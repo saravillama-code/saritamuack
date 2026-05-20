@@ -1,0 +1,278 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+  padding: 0;
+  color: #0010a0;
+  max-width: 900px; 
+  background-color: #01348b;
+}
+
+
+.navbar { 
+  background-color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.navbar a {
+  text-decoration: none;
+  color: #00025e;
+  margin-left: 15px;
+  font-size: 14px;
+  flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #003399;
+}
+
+
+
+.hero {
+  background-color: #ffffff;
+  background-image: url(images/home.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position:right center;
+  color: rgb;
+  padding: 30px;
+}
+
+.hero h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+.hero .fecha {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.hero .botones {
+  margin-top: 20px;
+}
+
+
+.hero .botones a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+.btn-principal {
+  background-color: #0b00a0;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+
+.btn-secundario {
+  background-color: transparent;
+  color: rgb(0, 7, 71);
+  border: 2px solid white;
+}
+
+
+
+.fechas {
+  padding: 30px;
+  background-color: #ffffff;
+}
+
+.fechas h2 {
+
+  color: #003399;
+  margin-bottom: 20px;
+}
+
+.cajas-fechas {
+  display: flex;
+justify-content: center;
+text-align: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.caja {
+  box-shadow: 9px 5px 5px gray;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 130px;
+}
+
+.caja .numero {
+  font-size: 32px;
+  font-weight: bold;
+  color: #003399;
+}
+
+.caja p {
+  font-size: 12px;
+  color: #555;
+  margin: 5px 0 0;
+}
+
+.porque {
+  background-color: white;
+  color: #0010a0;
+  padding: 30px;
+}
+
+.porque h2 {
+  color: #003399;
+  margin-bottom: 20px;
+}
+
+.razones {
+  display: flex;
+justify-content: center;
+text-align: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.razon {
+  text-align: center;
+  max-width: 130px;
+}
+
+.razon .icono {
+  font-size: 30px;
+}
+
+.razon p {
+  font-size: 13px;
+  color: #444;
+}
+
+
+.comprar {
+  background-color: #003399;
+  background-image: url(images/Fondo\ 2.png);
+  background-size: cover;
+  color: rgb(0, 15, 80);
+  text-align: center;
+  padding: 30px;
+}
+
+.comprar h2 {
+  font-size: 20px;
+}
+
+.comprar a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: white;
+  color: #003399;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+
+.footer {
+  background-color: #002277;
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.footer p {
+  margin: 4px 0;
+}
+ .ponentes-section {
+  padding: 2rem 1.5rem;
+  background: white;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ponentes-titulo {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0010a0;
+  border-bottom: 10px solid #0010a0;
+  border-radius: 5px;
+  padding-bottom: 8px;
+  margin-bottom: 2rem;
+}
+
+.ponente-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.ponente-foto {
+  width: 150px;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.ponente-badge {
+  font-size: 11px;
+  color: #185fa5;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+}
+
+.ponente-nombre {
+  font-size: 40px;
+  font-weight: 700;
+  color: #0010a0;
+  margin: 0 0 8px;
+}
+
+.ponente-desc {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.btn-wrap {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-agenda {
+  display: inline-block;
+  background: #0010a0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+}
